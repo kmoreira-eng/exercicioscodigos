@@ -1,0 +1,1 @@
+console.log("Hello, TypeScript! This is a test log for the revisaocurso.10.ts file.");
